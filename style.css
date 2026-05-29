@@ -1,0 +1,22 @@
+p{
+	color: yellowgreen;
+	font-size:60px;
+	background: white;
+
+
+ }
+ h1{
+ 	color: green;
+ 	background: black;
+ }
+body{
+	background: grey;
+}
+#c{
+	color: yellow;
+}
+#e{
+	color: blue;
+	background: black;
+	font-size: 50px;
+}
